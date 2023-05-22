@@ -48,7 +48,7 @@ S obzirom na navedenu licencu pod kojom će knjiga biti objavljena, možete ju k
   
 
 # Kako do knjige?
-Zadnja aktualna inačica knjige nalazi se na Google drive [poveznici](https://drive.google.com/drive/folders/1Z5yGg9BjOKZrY_0yxBp9v84NMCO_2n_l?usp=drive_link).
+Zadnja aktualna inačica knjige nalazi se na: 
 
 
 # Pitanja i sugestije
