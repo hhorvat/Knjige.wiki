@@ -40,10 +40,13 @@ Ako ste nastavnik ili učitelj, slobodno ju koristite za svoja predavanja (te š
 S obzirom na navedenu licencu pod kojom će knjiga biti objavljena, možete ju koristiti i u komercijalne svrhe i unutar svoje tvrtke.  
 
 
+
+
 # Dodaci
 
-**_Dodano, osim knjige vektorski sam nacrtao i nekoliko postera i shema koji prate knjigu i mogu vam biti pomoć pri učenju._**  
+**_Osim knjige vektorski sam nacrtao i nekoliko postera i shema koji prate knjigu i mogu vam biti pomoć pri učenju._**  
   
+
 
 Imate li neka pitanja ili komentare vezane za knjigu, možete me kontaktirati na: 
 [LinkedIn](https://www.linkedin.com/in/hrvoje-horvat-48477b1/)
