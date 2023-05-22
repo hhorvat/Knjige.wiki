@@ -47,7 +47,11 @@ S obzirom na navedenu licencu pod kojom će knjiga biti objavljena, možete ju k
 **_Osim knjige vektorski sam nacrtao i nekoliko postera i shema koji prate knjigu i mogu vam biti pomoć pri učenju._**  
   
 
+# Kako do knjige?
+Zadnja aktualna inačica knjige nalazi se na Google drive [poveznici](https://drive.google.com/drive/folders/1Z5yGg9BjOKZrY_0yxBp9v84NMCO_2n_l?usp=drive_link).
 
+
+# Pitanja i sugestije
 Imate li neka pitanja ili komentare vezane za knjigu, možete me kontaktirati na: 
 [LinkedIn](https://www.linkedin.com/in/hrvoje-horvat-48477b1/)
 ili na: hrvoje.horvat1@gmail.com
