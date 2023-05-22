@@ -14,7 +14,17 @@ Kasnije sam sve prebacio u **MS Word** i dodao ostatak sadržaja.
 Nakon predavanja i radionica zbog upita polaznika, dodavao sam i proširenja, a potom i još dublje detalje; zbog stvari na koje sam nailazio u svom poslu. Potom sam dodavao i ekspertne detalje i neke manje cjeline, koje su meni zatrebale u mom poslu i kasnijem istraživanju. Zatim sam dodao i mrežni dio, od osnova TCP/IP protokola, do svih detalja mrežnog stôga Linuxa, kao i konfiguracije i rada osnovnih protokola i servisa.  
 Na kraju, zbog suradnje s Fakulteta elektrotehnike, računarstva i informacijskih tehnologija (FERIT Osijek),  knjiga je malo drugačije uobličena, te su dodane neko osnove i još malo teorije, kako bi se knjiga u konačnici mogla koristiti i u nastavi srodnih predmeta (pr. računalne mreže, operativni sustavi i sl.)  Zatim su prema preporukama tehničkih i drugih suradnika pojedina poglavlja i cjeline još malo proširene.     
 
-Knjiga pred vama (PDF) inaćica je knjige čiji radni naziv je bio: "Uvod u Linux i Linux napredno",  koji je sada promijenjen u: "_**Operativni sustavi i računalne mreže - Linux u primjeni**_".    Knjiga je trenutno u procesu objave pod licencom: [Creative commons Attribution-ShareAlike 4.0 International license](https://creativecommons.org/licenses/by-sa/4.0/legalcode.hr) (CC BY-SA 4.0)   
+
+
+# Za koga je ova knjiga?
+Ova knjiga obrađuje osnove rada u tekstualnom okruženju Linuxa. Namijenjena je svima koji imaju vrlo malo ili niti malo iskustva s Linuxom. Dodatno gotovo svaka važnija cjelina sadrži napredna poglavlja, tako da knjiga može biti od koristi i naprednim korisnicima u cilju detaljnijeg razumijevanja ili optimizacije Linux sustava. Nadalje, knjiga je i za one koji imaju napredna znanja, kako bi ih dodatno produbili u naprrednim (ekspertnim) cjelinama.
+
+Napredna poglavlja također prate praktično upotrebljivi primjeri, koji su odabrani, jer sam ih i sam koristio, a do kojih sam došao, nakon dugog niza godina upotrebe linuxa u praksi. Naime smatram kako su konkretni primjeri iz prakse najbolji za ukazivanje na mogućnosti koje svatko treba isprobati i na koje se treba fokusirati. Nadalje teorija i prateći primjeri, mogu vam pomoći u raznim problematičnim situacijama ili u slučajevima, kada želite optimizirati određene podsustave Linuxa.
+
+
+# Korištenje i licenca
+Knjiga pred vama (PDF) inačica je knjige čiji radni naziv je bio: "Uvod u Linux i Linux napredno",  koji je sada promijenjen u: "_**Operativni sustavi i računalne mreže - Linux u primjeni**_".    
+Knjiga je trenutno u procesu objave pod licencom: [Creative commons Attribution-ShareAlike 4.0 International license](https://creativecommons.org/licenses/by-sa/4.0/legalcode.hr) (CC BY-SA 4.0)   
 
 To ukratko znači da ovu knjigu slobodno možete: 
 * Dijeliti dalje — možete umnažati i redistribuirati knjigu u bilo kojem mediju ili formatu. 
@@ -24,13 +34,16 @@ To ukratko znači da ovu knjigu slobodno možete:
 * Bez daljnjih ograničenja — Ne smijete dodavati pravne uvjete ili tehnološke mjere zaštite koji će druge pravno ograničiti da čine ono što im licenca dopušta.   
 
 
-
 Za sve detalje ove licence (CC BY-SA 4.0), pogledajte poveznicu: [https://creativecommons.org/licenses/by-sa/4.0/legalcode.hr](https://creativecommons.org/licenses/by-sa/4.0/legalcode.hr)      
 Ako mislite da bi nekome ova knjiga pomogla u učenju ili predavanju, slobodno ju proslijedite dalje. 
 Ako ste nastavnik ili učitelj, slobodno ju koristite za svoja predavanja (te širenje znanja i principa otvorenog kôda). 
 S obzirom na navedenu licencu pod kojom će knjiga biti objavljena, možete ju koristiti i u komercijalne svrhe i unutar svoje tvrtke.  
 
-**_Dodano, osim knjige vektorski sam nacrtao i nekoliko postera i shema koji prate knjigu i mogu biti pomoć pri učenju._**    
+
+# Dodaci
+
+**_Dodano, osim knjige vektorski sam nacrtao i nekoliko postera i shema koji prate knjigu i mogu vam biti pomoć pri učenju._**  
+  
 
 Imate li neka pitanja ili komentare vezane za knjigu, možete me kontaktirati na: 
 [LinkedIn](https://www.linkedin.com/in/hrvoje-horvat-48477b1/)
