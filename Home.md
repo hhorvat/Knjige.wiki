@@ -1,5 +1,3 @@
-Poštovani.
-
 # Kratki životopis
 Prvi puta susrećem se s računalima 1984.godine, s jednim od najpoznatijih računala: ZX Spectrum, kao prvim osobnim računalom, pod čijim utjecajem i ulazi u svijet računala. Kasnijih godina prelazim na modernije tehnologije i konačno na prvo PC računalo te odrađujem prvo umrežavanje s kolegama u naselju. 
 Sredinom 1990-tih po prvi puta upotrebljava **GNU/Linux** za prvi poslužitelj, te mi dalji životni odabir struke i zanimanja postaju i ostaju u svijetu IT-a. Uslijedili su honorarni poslovi umrežavanja i odražavanja računala i IT sustava. Od 2000.g. radio sam u tvrtki _**Siemens**_, potom u _**Siemens Convergence Creators**_ zatim u tvrtki _**ATOS**_ a zatim u tvrtki _**ENEA Software**_, a od 2022. godine prelazim u tvrtku _**Ericsson Nikola Tesla**_. Za više detalja o mojim iskustvima i poslovima koja sam obavljao, pogledajte moj profil na [LinkedIn-u](https://www.linkedin.com/in/hrvoje-horvat-48477b1/).
