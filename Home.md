@@ -19,6 +19,8 @@ Ova knjiga obrađuje osnove rada u tekstualnom okruženju Linuxa. Namijenjena je
 
 Napredna poglavlja također prate praktično upotrebljivi primjeri, koji su odabrani, jer sam ih i sam koristio, a do kojih sam došao, nakon dugog niza godina upotrebe linuxa u praksi. Naime smatram kako su konkretni primjeri iz prakse najbolji za ukazivanje na mogućnosti koje svatko treba isprobati i na koje se treba fokusirati. Nadalje teorija i prateći primjeri, mogu vam pomoći u raznim problematičnim situacijama ili u slučajevima, kada želite optimizirati određene podsustave Linuxa.
 
+# Dodaci
+Sve sheme, slike i fotografije, kao i multimedija koja se nalazi unutar knjige (PDF), dostupna je u izvornoj inačici na [Githubu](https://github.com/hhorvat/Slike).
 
 # Korištenje i licenca
 Knjiga pred vama (PDF) inačica je knjige čiji radni naziv je bio: "Uvod u Linux i Linux napredno",  koji je sada promijenjen u: "_**Operativni sustavi i računalne mreže - Linux u primjeni**_".    
