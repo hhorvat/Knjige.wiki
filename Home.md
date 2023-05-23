@@ -53,8 +53,8 @@ Zadnja aktualna inačica knjige nalazi se na: [poveznici](https://drive.google.c
 
 # Pitanja i sugestije
 Imate li neka pitanja ili komentare vezane za knjigu, možete me kontaktirati na: 
-[LinkedIn](https://www.linkedin.com/in/hrvoje-horvat-48477b1/)
-ili na: hrvoje.horvat1@gmail.com
+[LinkedIn](https://www.linkedin.com/in/hrvoje-horvat-48477b1/).
+
 
 Hrvoje Horvat
 
